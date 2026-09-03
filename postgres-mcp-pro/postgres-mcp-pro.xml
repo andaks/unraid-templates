@@ -22,8 +22,8 @@ I am using it to connect github copilot agent with my postgresql database.</Over
   <PostArgs>--access-mode=restricted --transport=sse</PostArgs>
   <CPUset/>
   <DateInstalled>1788443776</DateInstalled>
-  <DonateText/>
-  <DonateLink/>
+  <DonateText>If you like my work please consider donating.</DonateText>
+  <DonateLink>https://paypal.me/andakz</DonateLink>
   <Requires/>
   <Config Name="PostgreSQL Connection" Target="DATABASE_URI" Default="" Mode="" Description="Database connection string" Type="Variable" Display="always" Required="true" Mask="false">postgresql://user_db:user_pass@postgresql:5432/database_name</Config>
   <Config Name="Application Port" Target="8000" Default="" Mode="tcp" Description="Access Port" Type="Port" Display="always" Required="true" Mask="false">8000</Config>
