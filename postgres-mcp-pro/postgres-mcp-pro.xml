@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>postgres-mcp</Name>
+  <Repository>crystaldba/postgres-mcp:latest</Repository>
+  <Registry>https://hub.docker.com/r/crystaldba/postgres-mcp</Registry>
+  <Network>bridge</Network>
+  <MyIP/>
+  <MyMAC/>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://forums.unraid.net/topic/177991-support-andaks-docker-application</Support>
+  <Project>https://github.com/crystaldba/postgres-mcp</Project>
+  <ReadMe/>
+  <Overview>Postgres MCP Pro is an open source Model Context Protocol (MCP) server built to support you and your AI agents throughout the entire development process&#x2014;from initial coding, through testing and deployment, and to production tuning and maintenance.&#13;
+&#13;
+I am using it to connect github copilot agent with my postgresql database.</Overview>
+  <Category>AI: Tools:</Category>
+  <WebUI/>
+  <TemplateURL/>
+  <Icon>https://avatars.githubusercontent.com/u/156604495?s=60&amp;amp;v=4</Icon>
+  <ExtraParams/>
+  <PostArgs>--access-mode=restricted --transport=sse</PostArgs>
+  <CPUset/>
+  <DateInstalled>1788443776</DateInstalled>
+  <DonateText/>
+  <DonateLink/>
+  <Requires/>
+  <Config Name="PostgreSQL Connection" Target="DATABASE_URI" Default="" Mode="" Description="Database connection string" Type="Variable" Display="always" Required="true" Mask="false">postgresql://user_db:user_pass@postgresql:5432/database_name</Config>
+  <Config Name="Application Port" Target="8000" Default="" Mode="tcp" Description="Access Port" Type="Port" Display="always" Required="true" Mask="false">8000</Config>
+  <TailscaleStateDir/>
+</Container>
