@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <Container version="2">
   <Name>pgedge-postgres-mcp</Name>
-  <Repository>ghcr.io/pgedge/mcp-server:latest</Repository>
+  <Repository>ghcr.io/pgedge/postgres-mcp:latest</Repository>
   <Registry/>
   <Network>bridge</Network>
   <MyIP/>
