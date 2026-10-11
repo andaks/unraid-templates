@@ -1,0 +1,53 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>pgedge-postgres-mcp</Name>
+  <Repository>ghcr.io/pgedge/mcp-server:latest</Repository>
+  <Registry/>
+  <Network>bridge</Network>
+  <MyIP/>
+  <MyMAC/>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://forums.unraid.net/topic/177991-support-andaks-docker-application</Support>
+  <Project>https://docs.pgedge.com/</Project>
+  <ReadMe>NOT FOR PUBLIC-FACING APPLICATIONS: This MCP server provides LLMs with read access to your entire database schema and data. It should only be used for internal tools, developer workflows, or environments where all users are trusted.</ReadMe>
+  <Overview>The pgEdge Postgres Model Context Protocol (MCP) server enables SQL queries against PostgreSQL databases through MCP-compatible clients. The Natural Language Agent provides supporting functionality that allows you to use natural language to form SQL queries.&#13;
+&#13;
+Supported Versions: PostgreSQL 14 and higher.&#13;
+&#13;
+If you on windows, you can generate random api token using powershell with command:&#13;
+$bytes = New-Object byte[] 32&#13;
+[Security.Cryptography.RandomNumberGenerator]::Fill($bytes)&#13;
+[Convert]::ToHexString($bytes).ToLower()&#13;
+&#13;
+Then place it at "INIT_TOKENS".  You will use the same value as the MCP bearer token in ChatGPT, Copilot and others.</Overview>
+  <Category>AI: Tools:</Category>
+  <WebUI/>
+  <TemplateURL/>
+  <Icon>https://avatars.githubusercontent.com/u/112007662?s=60&amp;amp;v=4</Icon>
+  <ExtraParams/>
+  <PostArgs/>
+  <CPUset/>
+  <DateInstalled>1791756026</DateInstalled>
+  <DonateText>If you like my work please consider donating.</DonateText>
+  <DonateLink>https://paypal.me/andakz</DonateLink>
+  <Requires/>
+  <Config Name="MCP HTTP Port" Target="8080" Default="" Mode="tcp" Description="" Type="Port" Display="always" Required="true" Mask="false">8080</Config>
+  <Config Name="MCP Data" Target="/app/data" Default="" Mode="rw" Description="" Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/pgedge-postgres-mcp</Config>
+  <Config Name="HTTP Enabled" Target="PGEDGE_HTTP_ENABLED" Default="" Mode="" Description="" Type="Variable" Display="always" Required="false" Mask="false">true</Config>
+  <Config Name="HTTP Address" Target="PGEDGE_HTTP_ADDRESS" Default="" Mode="" Description="" Type="Variable" Display="always" Required="false" Mask="false">:8080</Config>
+  <Config Name="Authentication" Target="PGEDGE_AUTH_ENABLED" Default="" Mode="" Description="" Type="Variable" Display="always" Required="false" Mask="false">true</Config>
+  <Config Name="API Token" Target="INIT_TOKENS" Default="" Mode="" Description="" Type="Variable" Display="always" Required="false" Mask="false">791aaec185e51677165e850dcdb79fe77fb458ec1db06caf1420fdccbc376bb0</Config>
+  <Config Name="Database Host" Target="PGEDGE_DB_HOST" Default="" Mode="" Description="" Type="Variable" Display="always" Required="false" Mask="false">localhost</Config>
+  <Config Name="Database Port" Target="PGEDGE_DB_PORT" Default="" Mode="" Description="" Type="Variable" Display="always" Required="false" Mask="false">5432</Config>
+  <Config Name="Database Name" Target="PGEDGE_DB_NAME" Default="" Mode="" Description="" Type="Variable" Display="always" Required="false" Mask="false">dbname</Config>
+  <Config Name="Database User" Target="PGEDGE_DB_USER" Default="" Mode="" Description="" Type="Variable" Display="always" Required="false" Mask="false">dbuser</Config>
+  <Config Name="Database Password" Target="PGEDGE_DB_PASSWORD" Default="" Mode="" Description="" Type="Variable" Display="always" Required="false" Mask="false">dbpass</Config>
+  <Config Name="Database SSL Mode" Target="PGEDGE_DB_SSLMODE" Default="" Mode="" Description="disable for same-host internal network" Type="Variable" Display="always" Required="false" Mask="false">disable</Config>
+  <Config Name="Allow Writes" Target="PGEDGE_DB_ALLOW_WRITES" Default="" Mode="" Description="" Type="Variable" Display="always" Required="false" Mask="false">false</Config>
+  <Config Name="Debug" Target="PGEDGE_DEBUG" Default="" Mode="" Description="" Type="Variable" Display="always" Required="false" Mask="false">false</Config>
+  <Config Name="Embeddings" Target="PGEDGE_EMBEDDING_ENABLED" Default="" Mode="" Description="" Type="Variable" Display="always" Required="false" Mask="false">false</Config>
+  <Config Name="LLM Proxy" Target="PGEDGE_LLM_ENABLED" Default="" Mode="" Description="" Type="Variable" Display="always" Required="false" Mask="false">false</Config>
+  <Config Name="Knowledge Base" Target="PGEDGE_KB_ENABLED" Default="" Mode="" Description="" Type="Variable" Display="always" Required="false" Mask="false">false</Config>
+  <TailscaleStateDir/>
+</Container>
