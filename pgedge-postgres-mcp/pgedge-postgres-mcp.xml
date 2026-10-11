@@ -11,16 +11,19 @@
   <Support>https://forums.unraid.net/topic/177991-support-andaks-docker-application</Support>
   <Project>https://docs.pgedge.com/</Project>
   <ReadMe>NOT FOR PUBLIC-FACING APPLICATIONS: This MCP server provides LLMs with read access to your entire database schema and data. It should only be used for internal tools, developer workflows, or environments where all users are trusted.</ReadMe>
-  <Overview>The pgEdge Postgres Model Context Protocol (MCP) server enables SQL queries against PostgreSQL databases through MCP-compatible clients. The Natural Language Agent provides supporting functionality that allows you to use natural language to form SQL queries.&#13;
+    <Overview>The pgEdge Postgres Model Context Protocol (MCP) server enables SQL queries against PostgreSQL databases through MCP-compatible clients. The Natural Language Agent provides supporting functionality that allows you to use natural language to form SQL queries.&#13;
 &#13;
 Supported Versions: PostgreSQL 14 and higher.&#13;
 &#13;
 If you on windows, you can generate random api token using powershell with command:&#13;
-$bytes = New-Object byte[] 32&#13;
-[Security.Cryptography.RandomNumberGenerator]::Fill($bytes)&#13;
-[Convert]::ToHexString($bytes).ToLower()&#13;
+$bytes = New-Object byte 32&#13;
+::Fill($bytes)&#13;
+::ToHexString($bytes).ToLower()&#13;
 &#13;
-Then place it at "INIT_TOKENS".  You will use the same value as the MCP bearer token in ChatGPT, Copilot and others.</Overview>
+Then place it at "INIT_TOKENS".  You will use the same value as the MCP bearer token in ChatGPT, Copilot and others.&#13;
+&#13;
+Verify after starting:&#13;
+http://UNRAID_IP:8080/health</Overview>
   <Category>AI: Tools:</Category>
   <WebUI/>
   <TemplateURL/>
