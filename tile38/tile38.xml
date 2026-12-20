@@ -14,7 +14,7 @@
   <Category>Tools:</Category>
   <WebUI/>
   <TemplateURL/>
-  <Icon>https://tile38.com/img/logo.svg</Icon>
+  <Icon>https://raw.githubusercontent.com/andaks/unraid-templates/master/images/tile38-icon.svg</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
